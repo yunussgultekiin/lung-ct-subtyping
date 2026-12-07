@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-DATASET_URL="https://huggingface.co/datasets/yunussgultekiin/lung-cancer-dataset/resolve/main/Data-20240107T052410Z-001.zip"
+DATASET_URL="https://huggingface.co/datasets/Kabil007/LungCancer4Types/resolve/main/Data-20240107T052410Z-001.zip"
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO_ROOT"
